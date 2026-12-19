@@ -1,0 +1,17 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [master]
+
+jobs:
+  build-and-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Verify build and types
+        run: |
+          echo "Error: Simulated typecheck failure for testing Failing PRs inbox."
+          exit 1
